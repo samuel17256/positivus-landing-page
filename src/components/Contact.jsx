@@ -18,7 +18,7 @@ const Contact = () => {
             <span>Say Hi</span>
           </div>
           <div className="flex items-center gap-6">
-            <p className="bg-white px-5 py-5 border rounded-full">
+            <p className="bg-white px-6 py-6 border rounded-full">
            
            </p>
             <span>Get a Quote</span>

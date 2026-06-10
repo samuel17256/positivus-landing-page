@@ -3,7 +3,7 @@ import { HiStar } from "react-icons/hi2";
 
 const Testimonials = () => {
   return (
-    <div className="py-16">
+    <div className="py-16 mx-auto max-w-7xl">
       <div className="flex items-center gap-8 py-14">
         <h1 className="bg-[#aff855] px-1 text-xl rounded-lg font-medium py-2">
           Testimonials

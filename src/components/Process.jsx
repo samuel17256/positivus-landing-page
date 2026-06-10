@@ -2,7 +2,7 @@ import React from "react";
 
 const Process = () => {
   return (
-    <div>
+    <div className="flex flex-col mx-auto max-w-7xl">
       <div className="flex items-center gap-8 py-14">
         <h1 className="bg-[#b9ff66] px-1 text-xl rounded-lg font-medium py-2">
         Our Working process

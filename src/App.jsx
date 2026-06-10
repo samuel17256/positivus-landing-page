@@ -1,32 +1,25 @@
-import Layout from "./components/layout/Layout";
-import Hero from "./components/Hero";
-import PartnerLogos from "./components/PartnerLogos";
-import Sevices from "./components/Sevices";
-import Cta from "./components/Cta";
-import Casestudies from "./components/Casestudies";
-import Process from "./components/Process";
-import Team from "./components/Team";
-import Testimonials from "./components/Testimonials";
-import Contact from "./components/Contact";
+import { Routes, Route } from 'react-router-dom'
+
+import About from './components/pages/About'
+import Services from './components/pages/Services'
+import UseCases from './components/pages/UseCases'
+// import Pricing from './pages/Pricing'
+// import Blog from './pages/Blog'
+import Layout from './components/layout/Layout';
+import Home from './components/pages/Home';
 
 function App() {
-
   return (
-    <>
-     <div className="flex flex-col mx-auto container">
-      <Layout>
-        <Hero />
-        <PartnerLogos />
-        <Sevices />
-        <Cta />
-        <Casestudies />
-        <Process />
-        <Team />
-        <Testimonials />
-        <Contact />
-      </Layout>
-     </div>
-    </>
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="about" element={<About />} />
+        <Route path="services" element={<Services />} />
+        <Route path="use-cases" element={<UseCases />} />
+        {/* <Route path="pricing" element={<Pricing />} /> */}
+        {/* <Route path="blog" element={<Blog />} /> */}
+      </Route>
+    </Routes>
   )
 }
 

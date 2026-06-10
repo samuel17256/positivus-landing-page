@@ -3,7 +3,7 @@ import LearnMoreBtn2 from "./buttons/LearnMoreBtn2";
 
 const Casestudies = () => {
   return (
-    <div className="flex flex-col  py-18">
+    <div className="flex flex-col  py-18 mx-auto max-w-7xl">
       <div className="flex items-center gap-8 py-14">
         <h1 className="bg-[#b9ff66] px-1 text-xl rounded-lg font-medium py-2">Case studies</h1>
         <p className="text-sm max-w-sm">
